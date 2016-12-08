@@ -9,11 +9,13 @@ There are three required files to use our API:
 
 To include all files, it is required to click script settings (the button which orange square points at the picture below).
 
-pic1
+![](http://www.gamedistribution.com/images/gd-air/air-ios-1.PNG)
+
 
 After opening script settings, at "Library path" section we need to locate our required files. The picture below illustrates this window. To import **GDApi_v2.05.swc**, after clicking "+(plus) button" click "add .swc library button(the button which orange square points)" and locate the path where your GDApi_v2.05.swc file is. To import **com.vooxe.air.ane** and **com.vooxe.playerservices.ane**, after clicking "+(plus) button" click "add .ane files" button(the button which red square points)" and locate the path where your ane files are.
 
-pic2
+![](http://www.gamedistribution.com/images/gd-air/air-ios-2.PNG)
+
 
 ## XML Configuration
 
